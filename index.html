@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <h1>Temperature Converter</h1>
+      <p>Convert temperatures between Celsius, Fahrenheit, and Kelvin.</p>
+    </header>
+
+    <section class="converter-card">
+      <div class="input-group">
+        <label for="temperatureInput">Enter temperature</label>
+        <input id="temperatureInput" type="text" placeholder="e.g. 25" aria-label="Temperature value" />
+      </div>
+
+      <div class="input-group">
+        <label for="unitSelect">Input unit</label>
+        <select id="unitSelect" aria-label="Temperature unit">
+          <option value="celsius">Celsius (°C)</option>
+          <option value="fahrenheit">Fahrenheit (°F)</option>
+          <option value="kelvin">Kelvin (K)</option>
+        </select>
+      </div>
+
+      <div class="button-row">
+        <button id="convertButton" type="button">Convert</button>
+        <button id="clearButton" type="button" class="secondary">Clear</button>
+        <button id="downloadButton" type="button" class="secondary">Download History</button>
+      </div>
+
+      <div id="messageBox" class="message-box" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="results-card" aria-live="polite" id="resultsSection">
+      <h2>Results</h2>
+      <div class="result-row"><span>Celsius:</span><strong id="celsiusResult">—</strong></div>
+      <div class="result-row"><span>Fahrenheit:</span><strong id="fahrenheitResult">—</strong></div>
+      <div class="result-row"><span>Kelvin:</span><strong id="kelvinResult">—</strong></div>
+    </section>
+
+    <section class="history-card">
+      <h2>Conversion History</h2>
+      <ol id="historyList" class="history-list" aria-live="polite"></ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
